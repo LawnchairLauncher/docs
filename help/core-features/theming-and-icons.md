@@ -140,3 +140,32 @@ After changing fonts, you may need to restart Lawnchair.
 * Tap **Restart Lawnchair**.
 
 </details>
+
+<details>
+
+<summary>Blur is not working</summary>
+
+To use blur on Lawnchair 16 Beta 1 and above, your device must have the following specs:
+
+* Android 12 and above
+  * If your device has Android 17 QPR2 and above, blur is guaranteed to be supported, regardless of your OEM.
+* Battery saver turned off
+* OEM support
+  * Most stock Android devices should support it, such as:
+    * Pixel 6 and above
+    * High-end Nothing phones
+    * High-end Motorola phones
+  * Chinese OEMs vary in support. Generally, most high-end phones should support it, while budget phones do not.
+  * Exceptions include:
+    * One UI 8 and below
+
+To check if your device can support blur, follow these steps:
+
+1. [Turn on Developer options](https://developer.android.com/studio/debug/dev-options)
+2. Inside Developer options, scroll until you find the **Hardware accelerated rendering** section.
+3. Find the option **Allow window-level blurs**, then and turn it on.
+   * If you can't find the option under Settings, blur is not supported on your device.
+
+Source: [https://source.android.com/docs/core/display/window-blurs](https://source.android.com/docs/core/display/window-blurs)
+
+</details>
