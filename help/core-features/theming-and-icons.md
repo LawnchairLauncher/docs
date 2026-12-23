@@ -20,18 +20,8 @@ Icon packs provide a set of custom, full-color designs for your app icons.
 <summary>How to apply icon packs</summary>
 
 1. Go to **Home settings** > **General**.
-2. Tap **Icon style**.
-3. Select the icon pack you want.
-
-</details>
-
-<details open>
-
-<summary>What does <strong>Tint with accent color</strong> do?</summary>
-
-When turned on, Lawnchair applies your current accent color to all icons.
-
-This creates a more uniform look, but it can override an icon pack's intended colors.
+2. Tap **Icon packs**.
+3. Choose the icon pack you want.
 
 </details>
 
@@ -48,28 +38,60 @@ You can find supported icon packs here:
 
 #### Themed icons
 
-Themed icons are a modern Android feature that provides single-color, monochrome versions of icons. Lawnchair recolors them to match your wallpaper and theme.
+Themed icons recolors supported icons to match your color scheme. This feature applies on top of your chosen icon pack.
+
+<details open>
+
+<summary>What counts as a supported app?</summary>
+
+An app is supported if the developer provided a custom monochrome icon that third party launchers can use.&#x20;
+
+See the [Android Developers guide regarding adaptive icons](https://developer.android.com/develop/ui/compose/system/icon_design_adaptive) for more information.
+
+</details>
 
 {% include "../.gitbook/includes/turn-on-themed-icons.md" %}
 
-{% hint style="info" %}
-For the best themed icon experience, make sure you have a compatible icon source.
+<details>
 
-Lawnicons is built for Lawnchair and works as both an icon pack and a themed icon source. See [Lawnicons](../integrations/lawnicons.md) for details.
-{% endhint %}
+<summary>Restyle unsupported icons</summary>
+
+Unsupported apps will just show the original app icon.
+
+To keep a consistent look in your home screen, you can choose to turn on either of the following settings:
+
+* **Enforce themed icons**
+  * This restyles all unsupported app icons by converting each icon to have a flat monochromatic look, before applying the color scheme.
+  * Due to how this system works, some icons make look weird or inconsistent.&#x20;
+* **Themed icon pack**
+  * Supported icon packs, like [Lawnicons](../integrations/lawnicons.md), can be used to provide alternative monochrome icons for your apps.
+  * If a themed icon pack is chosen, Lawnchair does the following to find the right icon:
+    1. Check if an app provides its own monochrome icon.
+       * If so, use this icon.
+       * Otherwise, go to step 2.
+    2. Check if the themed icon pack has a monochrome icon for this app.
+       1. If so, use this icon.
+       2. Otherwise, use the icon pack or normal icon.
+  * To adjust this logic:
+    * Drag and drop what you wish to apply first to the top of the list.
+    * **Example:** If you want themed icon packs to apply first, drag it to be the first item in the list.
+
+</details>
+
+{% include "../.gitbook/includes/icon-pack-vs-themed-icon-pack.md" %}
 
 #### Per-icon customization
 
 You can also change the icon for a specific app on the home screen or in the app drawer.
 
 {% hint style="warning" %}
-**Important:** This feature only works for app icons. It does not support shortcuts or work profile apps.
+**Important:** This feature only works for app icons. It does not support shortcuts.
 {% endhint %}
 
 To change one icon:
 
 1. Long-press the app icon you want to change.
-2. Tap **Customize** (or the pencil icon).
+2. Tap <i class="fa-pencil">:pencil:</i> **Customize** (or the pencil icon).
 3. Tap the existing icon to open the icon editor.
    * Choose an icon from your installed icon packs.
 
@@ -97,7 +119,7 @@ This setting controls how Lawnchair picks its main colors.
 
 <summary>Adjusting color style</summary>
 
-If you use a non-system accent color, you can also change how Lawnchair applies it.
+If you use a non-system accent color, you can also change how Lawnchair generates its color scheme.
 
 1. Go to **Home settings** > **General**.
 2. Make sure **Accent color** is not set to **System**.
@@ -116,13 +138,5 @@ After changing fonts, you may need to restart Lawnchair.
 
 * Go to **Home settings** > **More** <i class="fa-ellipsis-vertical">:ellipsis-vertical:</i>.
 * Tap **Restart Lawnchair**.
-
-</details>
-
-<details>
-
-<summary>Icons appear strangely tinted or have unexpected colors</summary>
-
-Turn off **Tint with accent color** by following the steps in [What does **Tint with accent color** do?](theming-and-icons.md#what-does-tint-with-accent-color-do).
 
 </details>

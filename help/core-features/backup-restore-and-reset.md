@@ -25,11 +25,11 @@ Most settings are backed up automatically, including:
 
 <details open>
 
-<summary>What is not included in a backup</summary>
+<summary>What is <strong>not</strong> included in a backup</summary>
 
 * **Widgets**
   * Widget placement is saved, but widget data and internal settings are not.
-  * You need to reconfigure widgets after a restore.
+  * You need to set up widgets again after a restore.
 * **Third-party apps**
   * Integrations such as icon packs and Smartspacer still require their related apps to be installed.
   * If those apps are missing, Lawnchair falls back to its default settings.
@@ -42,12 +42,13 @@ Most settings are backed up automatically, including:
 
 To create a backup:
 
-1. Go to **Home settings** > **More** <i class="fa-ellipsis-vertical">:ellipsis-vertical:</i>.
-2. Tap <i class="fa-cloud-plus">:cloud-plus:</i> **Create backup**.
-3. Choose what to include:
+1. Go to **Home settings**
+2. Tap <i class="fa-clock-rotate-left">:clock-rotate-left:</i> **Backup and restore**.
+3. On the screen that appears, tap **Create backup**.
+4. Choose what to include:
    * **Layout and settings**: Backs up everything noted above.
    * **Wallpaper**: Backs up your current wallpaper. This setting does not work if you have a live wallpaper.
-4. Tap **Create**. You will be prompted to choose a name and location for your backup file.
+5. Tap **Create**. You will be prompted to choose a name and location for your backup file.
    * Save it somewhere easy to access, such as **Downloads** or a cloud drive folder.
    * The file will have a `.lawnchairbackup` extension (e.g., `Lawnchair_Backup January 01, 2026 00:00:00.lawnchairbackup`).
 
@@ -57,12 +58,13 @@ Restoring applies a previously saved `.lawnchairbackup` file to your current Law
 
 To restore a backup:
 
-1. Go to **Home settings** > **More** <i class="fa-ellipsis-vertical">:ellipsis-vertical:</i>.
-2. Tap <i class="fa-arrow-rotate-left">:arrow-rotate-left:</i> **Restore backup**.
-3. On the screen that appears, find and select your backup file.
-4. After selecting a backup, you can restore **Layout and settings**, **Wallpaper**, or both.
+1. Go to **Home settings.**
+2. Tap <i class="fa-clock-rotate-left">:clock-rotate-left:</i> **Backup and restore**.
+3. On the screen that appears, tap **Restore backup**.
+4. On the screen that appears, find and select your backup file.
+5. After selecting a backup, you can restore **Layout and settings**, **Wallpaper**, or both.
    * See **What gets backed up** for details.
-5. Tap **Restore**.
+6. Tap **Restore**.
 
 ### Restoring a Nova backup
 
@@ -84,7 +86,7 @@ This helps if you are moving from Nova Launcher.
 
 <details>
 
-<summary>What is <em>not</em> restored from a backup</summary>
+<summary>What is <em><strong>not</strong></em> restored from a backup</summary>
 
 * Nova-specific settings such as Nova gestures and notification badges
 * Subgrid layouts. Lawnchair aligns these items to the nearest standard grid position.
@@ -96,12 +98,14 @@ This helps if you are moving from Nova Launcher.
 
 To restore a Nova backup:
 
-1. Go to **Home settings** > **More** <i class="fa-ellipsis-vertical">:ellipsis-vertical:</i>.
-2. Tap <i class="fa-arrow-rotate-left">:arrow-rotate-left:</i> **Restore Nova backup**.
+1. Go to **Home settings.**
+2. Tap <i class="fa-clock-rotate-left">:clock-rotate-left:</i> **Backup and restore**, then tap **Restore backup**.
 3. On the screen that appears, find and select your backup file.
 4. A confirmation screen will appear, showing a summary of what will be restored.
-  * If your Nova setup used subgrid positioning, Lawnchair will warn you that those items will be aligned to the standard grid.
-  * You can optionally tap **Add extra row to show At a Glance** if you want to show this feature.
+
+* If your Nova setup used subgrid positioning, Lawnchair will warn you that those items will be aligned to the standard grid.
+* You can optionally tap **Add extra row to show At a Glance** if you want to show this feature.
+
 5. Tap **Restore**.
 
 ### Reset settings to default

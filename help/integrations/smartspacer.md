@@ -59,13 +59,3 @@ If the widget disappears, restarting Lawnchair often restores it:
 {% include "../.gitbook/includes/restart-lawnchair.md" %}
 
 </details>
-
-<details>
-
-<summary>The widget is misaligned or has incorrect padding</summary>
-
-This is a known Lawnchair issue. Alignment can be inconsistent on some screen densities and grid layouts.
-
-There is currently no manual fix for this in Lawnchair settings.
-
-</details>

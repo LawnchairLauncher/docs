@@ -18,7 +18,9 @@ You can use it in two ways inside Lawnchair:
 
 ### Use Lawnicons in Lawnchair
 
-Lawnicons works as both an icon pack and a themed icon source.
+Lawnicons works as both an icon pack and a themed icon pack.
+
+{% include "../.gitbook/includes/icon-pack-vs-themed-icon-pack.md" %}
 
 #### Use it as an icon pack
 
@@ -26,28 +28,13 @@ Lawnicons works as both an icon pack and a themed icon source.
 2. Tap **Icon style**.
 3. On the screen that appears, choose **Lawnicons** from the list.
 
-#### Use it as a themed icon source
+#### Use it as a themed icon pack
 
-When you use Lawnicons as a themed icon source, Lawnchair recolors its monochrome icons to match your current theme.
-
-{% include "../.gitbook/includes/turn-on-themed-icons.md" %}
+1. [Turn on themed icons](../core-features/theming-and-icons.md#themed-icons).
+2. Tap **Themed icon pack**.
+3. On the sheet that appears, choose **Lawnicons**.
 
 ### Common issues
-
-<details open>
-
-<summary>What's the difference between an icon pack and a themed icon source?</summary>
-
-The options look similar, but they work differently:
-
-* **As an icon pack**
-  * Applies Lawnicons' default look.
-  * On supported devices, that look can reflect your wallpaper colors.
-* **As a themed icon source**
-  * Uses Lawnicons' monochrome icons.
-  * Lawnchair then recolors them to match its current theme.
-
-</details>
 
 <details>
 
